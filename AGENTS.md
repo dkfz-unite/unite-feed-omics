@@ -189,7 +189,7 @@ are updated separately.
 
 ### Shared libraries
 
-All projects pin `Unite.Data.Context` 12.10.33 (bumped from 12.10.3 on `fix/default-project-public`),
+All projects pin `Unite.Data.Context` 12.11.0,
 `Unite.Indices.Context` 13.10.0 (latest 13.10.20) and `Unite.Cache` 1.2.3.
 Check whether a model change in `unite-data`/`unite-indices` needs a package
 bump here. `Clients/JsonHttpClient.cs` duplicates the copy in Composer.
