@@ -21,7 +21,7 @@ Keep common rules in `.github`; keep component details in this repository.
 ## Omics feed
 
 Status: reviewed with the owner (2026-10-07/08). Defects found during the
-review are tracked in Jira (UNITE-DEV, epic "Known Issues"); see the shared
+review are tracked in `dkfz-unite/unite-tracking` (epic "Known Issues"); see the shared
 [Track defects](../unite-meta/AGENTS.md#track-defects).
 
 The omics feed ingests digital samples, their analysis results and resource
