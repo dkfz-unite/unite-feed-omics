@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
-# FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/aspnet:8.0 AS base
-FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS base
+# FROM --platform=$BUILDPLATFORM mcr.microsoft.com/dotnet/aspnet:11.0 AS base
+FROM mcr.microsoft.com/dotnet/aspnet:11.0 AS base
 ENV ASPNETCORE_HTTP_PORTS=80
 RUN apt-get update && apt-get install -y \
     tabix \
@@ -9,7 +9,7 @@ RUN apt-get update && apt-get install -y \
 WORKDIR /app
 EXPOSE 80
 
-FROM mcr.microsoft.com/dotnet/sdk:8.0 AS restore
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS restore
 ARG USER
 WORKDIR /src
 COPY ["Unite.Omics.Annotations/Unite.Omics.Annotations.csproj", "Unite.Omics.Annotations/"]

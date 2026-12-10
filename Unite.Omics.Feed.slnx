@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Unite.Omics.Annotations/Unite.Omics.Annotations.csproj" />
+  <Project Path="Unite.Omics.Feed.Web/Unite.Omics.Feed.Web.csproj" />
+  <Project Path="Unite.Omics.Feed/Unite.Omics.Feed.csproj" />
+  <Project Path="Unite.Omics.Indices/Unite.Omics.Indices.csproj" />
+</Solution>
