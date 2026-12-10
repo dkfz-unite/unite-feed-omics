@@ -74,7 +74,8 @@ files. Read those first. Developer-specific notes:
   the writers and repositories, e.g. for chromosome-arm detection). Each sample
   declares its original `genome`. Valid SM, CNV and SV submissions from the
   other supported build are lifted synchronously before staging; CNV profiles
-  bypass liftover. Rules for which data must match are in the [Domain
+  bypass liftover (chromosome arms are build-independent). The sample `genome`
+  is not compared with the instance's build; see the [Domain
   model](../unite-meta/docs/domain.md#genome-build).
 - `Docs/api.md` documents the public submission endpoints. It deliberately
   omits `api/indexing/*` (administrator-only reindexing) and

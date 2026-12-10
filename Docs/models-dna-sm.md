@@ -48,6 +48,7 @@ The model is used to upload the data of simple mutations (SM) calling result fil
 **`genome`*** - Reference genome.
 - Type: _String_
 - Possible values: `GRCh37`, `GRCh38`
+- Note: if the target sample's genome differs from the genome build of the UNITE instance, the variants are lifted over to the instance's build before staging, see [Genome liftover](api.md#genome-liftover).
 - Example: `GRCh37`
 
 **`entries_scope`** - Mutation types completely covered by this upload. Optional; omitted, null or empty scope covers all SM types.

@@ -48,6 +48,7 @@ The model is used to upload the data of copy number variants (CNV) calling resul
 **`genome`*** - Reference genome.
 - Type: _String_
 - Possible values: `GRCh37`, `GRCh38`
+- Note: if the target sample's genome differs from the genome build of the UNITE instance, the variants are lifted over to the instance's build before staging, see [Genome liftover](api.md#genome-liftover).
 - Example: `GRCh37`
 
 **`purity`** - Estimated sample purity (TCC) percentage of tumor cells in the tissue.
