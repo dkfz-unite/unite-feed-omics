@@ -192,8 +192,8 @@ are updated separately.
 
 ### Shared libraries
 
-All projects pin `Unite.Data.Context` 13.0.0, `Unite.Indices.Context` 14.0.0
-and `Unite.Cache` 2.0.0 (the .NET 11 versions), and `Unite.Essentials.Tsv` 4.2.0.
+All projects use `Unite.Data.Context`, `Unite.Indices.Context`, `Unite.Cache`
+and `Unite.Essentials.Tsv`; the project files hold the pinned versions.
 Check whether a model change in `unite-data`/`unite-indices` needs a package
 bump here. `Clients/JsonHttpClient.cs` duplicates the copy in Composer.
 
